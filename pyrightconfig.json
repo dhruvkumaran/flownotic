@@ -1,0 +1,10 @@
+{
+    "include": ["backend"],
+    "venvPath": "/home/palankarta/WorkSpace/Development/flownotic/backend",
+    "venv": ".venv",
+    "extraPaths": [
+        "/home/palankarta/WorkSpace/Development/flownotic/backend"
+    ],
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "warning"
+}

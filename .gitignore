@@ -1,0 +1,64 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Python / Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+*.log
+*.pot
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# ========================
+# Node / Frontend
+# ========================
+node_modules/
+dist/
+dev-dist/
+*.local
+.cache/
+coverage/
+
+# ========================
+# Capacitor / Android
+# ========================
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+*.apk
+*.aab
+*.keystore
+
+# ========================
+# VS Code
+# ========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ========================
+# Misc
+# ========================
+*.DS_Store
+Thumbs.db
+build.log
